@@ -466,3 +466,10 @@ footer {
         font-size: 0.6rem !important ;
     } */
 }
+a.btn-custom,
+a.btn-reserva {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
